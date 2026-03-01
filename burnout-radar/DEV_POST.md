@@ -19,7 +19,7 @@ I built **burnout.radar** because I don't want that to keep happening to people 
 **burnout.radar** is a lightweight, non-medical web app that helps students detect burnout *before it hits* — by tracking four daily signals and surfacing drift patterns over 5 weeks.
 
 > **Live demo**: [your-link-here]
-> **GitHub**: [github.com/your-username/burnout-radar](https://github.com/your-username/burnout-radar)
+> **GitHub**: [github.com/AsamaeS/burnout-radar](https://github.com/AsamaeS/burnout-radar)
 
 ---
 
